@@ -1,0 +1,3559 @@
+[
+    {
+        "Producto": "'AC001-001'",
+        "GLOSA": "POTE ACRILICO  5 OZ CON TAPA ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AC001-002'",
+        "GLOSA": "POTE ACRILICO  8 OZ CON TAPA ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AC001-003'",
+        "GLOSA": "POTE ACRILICO 2 OZ CON TAPA ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AC002-001'",
+        "GLOSA": "COPA CHAMPAGNE ACRILICA ( 400 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AC002-002'",
+        "GLOSA": "COPA VINO ACRILICA ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AL001-001'",
+        "GLOSA": "ALUMINIO C 5 CPACK  ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AL001-002'",
+        "GLOSA": "ALUMINIO C 8 CPACK  ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AL001-003'",
+        "GLOSA": "ALUMINIO C 10 CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AL001-004'",
+        "GLOSA": "ALUMINIO C 10 BOPS CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AL001-005'",
+        "GLOSA": "ALUMINIO C 10 LX ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AL001-006'",
+        "GLOSA": "ALUMINIO C 18 CPACK ( 600 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AL001-007'",
+        "GLOSA": "ALUMINIO C 18 BOPS CPACK ( 600 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AL001-008'",
+        "GLOSA": "ALUMINIO C 20 CPACK ( 800 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AL001-009'",
+        "GLOSA": "ALUMINIO C 20 BOPS  ( 1200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AL001-010'",
+        "GLOSA": "ALUMINIO C 25 CPACK ( 600 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AL001-011'",
+        "GLOSA": "ALUMINIO C 30 CPACK ( 600 UXC )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AL001-012'",
+        "GLOSA": "ALUMINIO C 30 BOPS CPACK ( 600 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AL001-013'",
+        "GLOSA": "ALUMINIO C 40 CPACK ( 400 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AL001-014'",
+        "GLOSA": "ALUMINIO 7.5 METROS ROLLO ( 50 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AL001-015'",
+        "GLOSA": "ALUMINIO 40 METROS ROLLO ( 30 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AL001-016'",
+        "GLOSA": "ALUMINIO 100 METROS ESTUCHE ( 12 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'AL001-017'",
+        "GLOSA": "ALUMINIO BOLSA PARA POLLO  ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'B0012-013'",
+        "GLOSA": "BOLAS DE BASURA 110x120x0,6",
+        "FechaVigencia": 46023,
+        "FechaModif": 46037.51994212963
+    },
+    {
+        "Producto": "'BO001-001'",
+        "GLOSA": "BOLSA CELOFAN 7X15 ( 70 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-002'",
+        "GLOSA": "BOLSA CELOFAN 8X16 ( 70 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-003'",
+        "GLOSA": "BOLSA CELOFAN 8X20 ( 70 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-004'",
+        "GLOSA": "BOLSA CELOFAN 10X16 ( 70 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-005'",
+        "GLOSA": "BOLSA CELOFAN 10X20 ( 7000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-006'",
+        "GLOSA": "BOLSA CELFOAN 10X25 ( 120 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-007'",
+        "GLOSA": "BOLSA CELOFAN 12.5X15 ( 9000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-008'",
+        "GLOSA": "BOLSA CELOFAN 12X20 ( 13000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-009'",
+        "GLOSA": "BOLSA CELOFAN 12X25 ( 95 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-010'",
+        "GLOSA": "BOLSA CELOFAN 15X20 ( 110 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-011'",
+        "GLOSA": "BOLSA CELOFAN 15X25  ( 8000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-012'",
+        "GLOSA": "BOLSA CELOFAN 15X30 ( 35 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-013'",
+        "GLOSA": "BOLSA CELOFAN 15X30 ( 70 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-014'",
+        "GLOSA": "BOLSA CELOFAN 20X25 (6000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-015'",
+        "GLOSA": "BOLSA CELOFAN 20X25 ( 65 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-016'",
+        "GLOSA": "BOLSA CELOFAN 20X30 ( 5000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-017'",
+        "GLOSA": "BOLSA CELOFAN 20X40 ( 40 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-018'",
+        "GLOSA": "BOLSA CELOFAN 25X30 ( 4000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-019'",
+        "GLOSA": "BOLSA CELOFAN 25X35 ( 3600 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-020'",
+        "GLOSA": "BOLSA CELOFAN 25X40 ( 30 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-021'",
+        "GLOSA": "BOLSA CELOFAN 30X40 ( 27 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-022'",
+        "GLOSA": "BOLSA CELOFAN 35X50 ( 1800 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-023'",
+        "GLOSA": "BOLSA CELOFAN 20X30 PASCUA ( 48 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-024'",
+        "GLOSA": "BOLSA CELOFAN 25X35 PASCUA SANTA ESTER ( 45 UXC )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-025'",
+        "GLOSA": "BOLSA CELOFAN 25X35 PASCUA VANNI ( 10 UXC )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-026'",
+        "GLOSA": "BOLSA CELOFAN 30X40 PASCUA VANNI ( 10 UXC )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO001-027'",
+        "GLOSA": "BOLSA CELOFAN 30X40 PASCUA SANTA ESTER ( 33 UXC )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-001'",
+        "GLOSA": "BOLSA BAJA 10X20X0.22 CPACK ( 14000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-002'",
+        "GLOSA": "BOLSA BAJA 10X25X0.22 CPACK  ( 11000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-003'",
+        "GLOSA": "BOLSA BAJA 12X20X0.22 CPACK ( 12000 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-004'",
+        "GLOSA": "BOLSA BAJA 12X25X0.22 CPACK ( 9000 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-005'",
+        "GLOSA": "BOLSA BAJA 12X30X0.22 CPACK ( 8000 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-006'",
+        "GLOSA": "BOLSA BAJA 12X35X0.22 CPACK ( 7000 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-007'",
+        "GLOSA": "BOLSA BAJA 13X35X0.22 CPACK ( 6000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-008'",
+        "GLOSA": "BOLSA BAJA 14X40X0.22 CPACK ( 5000 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-009'",
+        "GLOSA": "BOLSA BAJA 15X20X0.22  CPACK ( 9000 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-010'",
+        "GLOSA": "BOLSA BAJA 15X25X0.22 CPACK ( 8000 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-011'",
+        "GLOSA": "BOLSA BAJA 15X30X0.22 CPACK ( 6000 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-012'",
+        "GLOSA": "BOLSA BAJA 15X35X0.22 CPACK (6000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-013'",
+        "GLOSA": "BOLSA BAJA 20X25X0.22 CPACK ( 6000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-014'",
+        "GLOSA": "BOLSA BAJA 20X30X0.22 CAPCK ( 5000 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-015'",
+        "GLOSA": "BOLSA BAJA 20X35X0.22 CPACK ( 4000 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-016'",
+        "GLOSA": "BOLSA BAJA 20X40X0.22  CPACK",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-017'",
+        "GLOSA": "BOLSA BAJA 25X35X0.22 CPACK ( 2800 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-018'",
+        "GLOSA": "BOLSA BAJA 25X40X0.22 CPACK",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-019'",
+        "GLOSA": "BOLSA BAJA 30X40X0.22 CPACK ( 2000 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-020'",
+        "GLOSA": "BOLSA BAJA 40X50X0.22  (1300)CPACK",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO002-021'",
+        "GLOSA": "BOLSA BAJA 30X50X0.22 CAPCK ( 1300 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO003-001'",
+        "GLOSA": "BOLSA CUBO 4X25X0.22 CPACK ( 25000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO003-002'",
+        "GLOSA": "BOLSA CUBO 4X30X0.22 CPACK ( 35000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO003-003'",
+        "GLOSA": "BOLSA CUBO 5X25X0.22 CPACK ( 20000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO003-004'",
+        "GLOSA": "BOLSA CUBO 5X300.22 CPACK ( 30000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO004-001'",
+        "GLOSA": "BOLSA DE BASURA NATURAL 50X70X0.20 CPACK ( 1000 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO004-002'",
+        "GLOSA": "BOLSA DE BASURA NATURAL 70X90X0.20 CPACK ( 400 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO004-003'",
+        "GLOSA": "BOLSA DE BASURA NATURAL 80X110X0.23 CPACK ( 400 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO004-004'",
+        "GLOSA": "BOLSA DE BASURA NATURAL 90X120X0.25 CPACK ( 400 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO004-005'",
+        "GLOSA": "BOLSA DE BASURA NATURAL 100X100X0.25 CPACK ( 200 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO004-006'",
+        "GLOSA": "BOLSA DE BASURA NATURAL 100X120X0.25 CPACK ( 200 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO004-007'",
+        "GLOSA": "BOLSA DE BASURA NATURAL 120X140X0.25 CPACK ( 200 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-001'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 50X55X0.20 CPACK  ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-002'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 50X70X0.20 CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-003'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 50X70X0.25 CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-004'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 50X70X0.50 CPACK( 600 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-005'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 70X90X0.25 CPACK ( 400 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-006'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 70X90X0.60 CPACK ( 300 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-007'",
+        "GLOSA": "BOLSA DE BASURA NEGRA  80X110X0.25 CPACK ( 400 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-008'",
+        "GLOSA": "BOLSA DE BASURA NEGRA  80X110X0.60 CPACK ( 200 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-009'",
+        "GLOSA": "BOLSA DE BASURA NEGRA  80X110X0.70 CPACK( 200 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-010'",
+        "GLOSA": "BOLSA DE BASURA NEGRA  90X120X0.25  CPACK ( 400 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-011'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 90X120X0.45 CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-012'",
+        "GLOSA": "BOLSA DE BASURA NEGRA  90X120X0.60 CPACK ( 150 UXC) ",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-013'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 100X120X0.30 CPACK ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-014'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 100X120X0.60 CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-015'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 100X120X0.70 CPACK( 150 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-016'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 120X140X0.30 CPACK ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-017'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 120X140X0.070 CPACK ( 50 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-018'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 110X130X0.60 CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-019'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 110X130X0.70 CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-020'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 140X160X0.50 CPACK( 50 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-021'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 140X160X0.80 CPACK ( 50 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-022'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 100X120X0.70 ( 150 UXC) SUJETO A FABRICACION",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-023'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 120X140X0.30 ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-024'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 120X140X0.070 ( 150 UXC) SUJETO A FABRICACION",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-025'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 110X130X0.60 ( 100 UXC) SUJETO A FABRICACION",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-026'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 110X130X0.70 ( 100 UXC) SUJETO A FABRICACION",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-027'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 140X160X0.50 ( 50 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-028'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 140X160X0.80 ( 50 UXC) SUJETO A FABRICACCION",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO005-039'",
+        "GLOSA": "BOLSA DE BASURA NEGRA 100X120X0.40",
+        "FechaVigencia": 46023,
+        "FechaModif": 46082.683530092596
+    },
+    {
+        "Producto": "'BO006-001'",
+        "GLOSA": "BOLSA BAJA GRUESA 15X30X0.6 CPACK ( 25K )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO006-002'",
+        "GLOSA": "BOLSA BAJA GRUESA 15X35X0.6 CPACK ( 25K )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO006-003'",
+        "GLOSA": "BOLSA BAJA GRUESA 20X30X0.6 CPACK ( 25K )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO006-004'",
+        "GLOSA": "BOLSA BAJA GRUESA 40X60X0.6 CPACK ( 25K )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO006-005'",
+        "GLOSA": "BOLSA BAJA GRUESA 50X70X0.6 CPACK ( 25K )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO007-001'",
+        "GLOSA": "BOLSA ZIPPER 3X3 ( 300 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO007-002'",
+        "GLOSA": "BOLSA ZIPPER 4X6 ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO007-003'",
+        "GLOSA": "BOLSA ZIPPER 5X6 ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO007-004'",
+        "GLOSA": "BOLSA ZIPPER 6X10 ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO007-005'",
+        "GLOSA": "BOLSA ZIPPER 15X16 ( 50 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO007-006'",
+        "GLOSA": "BOLSA ZIPPER 18X20 ( 30 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO007-007'",
+        "GLOSA": "BOLSA ZIPPER 20X25 ( 30 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-001'",
+        "GLOSA": "BOLSA CAMISETA 28X35 BLANCA CPACK( 10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-002'",
+        "GLOSA": "BOLSA CAMISETA 28X35 COLOR CPACK ( 10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-003'",
+        "GLOSA": "BOLSA CAMISETA 28X35 NEGRA CPACK ( 10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-004'",
+        "GLOSA": "BOLSA CAMISETA 28X35 AMARILLO CPACK( 10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-005'",
+        "GLOSA": "BOLSA CAMISETA 28X35 LILA CPACK ( 10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-006'",
+        "GLOSA": "BOLSA CAMISETA 28X35 ROJO CPACK ( 10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-007'",
+        "GLOSA": "BOLSA CAMISETA 35X40 BLANCA CPACK ( 10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-008'",
+        "GLOSA": "BOLSA CAMISETA 35X40 AMARILLO CPACK ( 10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-009'",
+        "GLOSA": "BOLSA CAMISETA 35X40 LILA CPACK ( 10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-010'",
+        "GLOSA": "BOLSA CAMISETA 35X40 VERDE CPACK ( 10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-011'",
+        "GLOSA": "BOLSA CAMISETA 35X40 ROJO CPACK ( 10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-012'",
+        "GLOSA": "BOLSA CAMISETA 35X40 AZUL CPACK ( 10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-013'",
+        "GLOSA": "BOLSA CAMISETA 35X40 COLOR CPACK ( 10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-014'",
+        "GLOSA": "BOLSA CAMISETA 35X45 BLANCA CPACK ( 10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-015'",
+        "GLOSA": "BOLSA CAMISETA 35X40 NEGRA CPACK ( 10000 UXC )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-016'",
+        "GLOSA": "BOLSA CAMISETA 40X50 BLANCA CPACK ( 5000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-017'",
+        "GLOSA": "BOLSA CAMISETA 40X50 AMARILLO CPACK ( 5000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-018'",
+        "GLOSA": "BOLSA CAMISETA 40X50 LILA CPACK ( 5000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-019'",
+        "GLOSA": "BOLSA CAMISETA 40X50 VERDE CPACK( 5000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-020'",
+        "GLOSA": "BOLSA CAMISETA 40X50 AZUL CPACK ( 5000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-021'",
+        "GLOSA": "BOLSA CAMISETA 40X50 ROJO CPACK ( 5000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-022'",
+        "GLOSA": "BOLSA CAMISETA 40X50 NEGRA CPACK ( 5000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-023'",
+        "GLOSA": "BOLSA CAMISETA 40X50 COLOR CPACK ( 5000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-024'",
+        "GLOSA": "BOLSA CAMISETA 50X60 BLANCA CPACK ( 3000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-025'",
+        "GLOSA": "BOLSA CAMISETA 50X60 AMARILLO CPACK ( 3000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-026'",
+        "GLOSA": "BOLSA CAMISETA 50X60 VERDE CPACK ( 3000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-027'",
+        "GLOSA": "BOLSA CAMISETA 50X60 COLOR CPACK ( 3000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-028'",
+        "GLOSA": "BOLSA CAMISETA 60X70 BLANCA CPACK ( 2000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-029'",
+        "GLOSA": "BOLSA CAMISETA 60X70 COLOR CPACK ( 2000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-030'",
+        "GLOSA": "BOLSA CAMISETA 60X70 NEGRA CPACK ( 2000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-031'",
+        "GLOSA": "BOLSA CAMISETA BOTILLERA 40X50 CPACK ( 3000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-032'",
+        "GLOSA": "BOLSA CAMISETA BOTILLERA 35X50 CPACK ( 3500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-033'",
+        "GLOSA": "BOLSA CAMISETA PENITENCIARIA 60X70 BLANCA  CPACK ( 250 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO008-035'",
+        "GLOSA": "BOLSA CAMISETA 45X55 BLANCA CPACK (4000UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46050.70675925926
+    },
+    {
+        "Producto": "'BO008-038'",
+        "GLOSA": "BOLSA CAMISETA 30X35 ESPECIAL CPACK (10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.73415509259
+    },
+    {
+        "Producto": "'BO008-039'",
+        "GLOSA": "BOLSA CAMISETA 35X40 ESPECIAL CPACK (10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.735914351855
+    },
+    {
+        "Producto": "'BO008-040'",
+        "GLOSA": "BOLSA CAMISETA 42X50 ESPECIAL CPACK (5000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.73747685185
+    },
+    {
+        "Producto": "'BO008-041'",
+        "GLOSA": "BOLSA CAMISETA 35X45 VERDE CPACK (10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.73925925926
+    },
+    {
+        "Producto": "'BO008-042'",
+        "GLOSA": "BOLSA CAMISETA 40X45 BOTILLERA CPACK (3000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.740636574075
+    },
+    {
+        "Producto": "'BO008-043'",
+        "GLOSA": "BOLSA CAMISETA 35X40 NATURAL CPACK (10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.74253472222
+    },
+    {
+        "Producto": "'BO008-044'",
+        "GLOSA": "BOLSA CAMISETA 40X50 NATURAL CPACK (5000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.743842592594
+    },
+    {
+        "Producto": "'BO008-045'",
+        "GLOSA": "BOLSA CAMISETA 50X60 NATURAL CPACK (3000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.74466435185
+    },
+    {
+        "Producto": "'BO008-046'",
+        "GLOSA": "BOLSA CAMISETA 28X35 AZUL CPACK (10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.74596064815
+    },
+    {
+        "Producto": "'BO008-047'",
+        "GLOSA": "BOLSA CAMISETA 35X40 DAMASCO CPACK (10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.746886574074
+    },
+    {
+        "Producto": "'BO008-048'",
+        "GLOSA": "BOLSA CAMISETA 40X50 DAMASCO CPACK (5000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.74796296296
+    },
+    {
+        "Producto": "'BO008-049'",
+        "GLOSA": "BOLSA CAMISETA 28X35 VERDE CPACK (10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.748761574076
+    },
+    {
+        "Producto": "'BO008-050'",
+        "GLOSA": "BOLSA CAMISETA 50X60 ROJO CPACK (3000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.74984953704
+    },
+    {
+        "Producto": "'BO008-051'",
+        "GLOSA": "BOLSA CAMISETA 50X60 AZUL CPACK (3000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.75105324074
+    },
+    {
+        "Producto": "'BO008-052'",
+        "GLOSA": "BOLSA CAMISETA 28X35 DAMASCO (10000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.75194444445
+    },
+    {
+        "Producto": "'BO008-053'",
+        "GLOSA": "BOLSA CAMISETA 55X65 BLANCA CPACK (1500UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.76497685185
+    },
+    {
+        "Producto": "'BO008-054'",
+        "GLOSA": "BOLSA CAMISETA 45X55 ESPECIAL CPACK (2500UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.77893518518
+    },
+    {
+        "Producto": "'BO008-055'",
+        "GLOSA": "BOLSA CAMISETA 35X45 ESPECIA CPACK (8000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46064.368425925924
+    },
+    {
+        "Producto": "'BO008-056'",
+        "GLOSA": "BOLSA CAMISETA 50X60 ESPECIAL CPACK (3000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46064.37715277778
+    },
+    {
+        "Producto": "'BO008-057'",
+        "GLOSA": "BOLSA CAMISETA 60X70 NATURAL CPACK (2000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46064.378275462965
+    },
+    {
+        "Producto": "'BO008-058'",
+        "GLOSA": "BOLSA CAMISETA 60X70 ROJA CPACK (2000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46064.3796875
+    },
+    {
+        "Producto": "'BO008-34'",
+        "GLOSA": "BOLSA CAMISETA 50X60 NEGRA CPACK",
+        "FechaVigencia": 46023,
+        "FechaModif": 46044.50164351852
+    },
+    {
+        "Producto": "'BO009-001'",
+        "GLOSA": "BOLSA TACO 20X30 ( 20000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO009-002'",
+        "GLOSA": "BOLSA TACO 20X30 CPACK  ( 20000 UXC) NACIONAL",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO009-003'",
+        "GLOSA": "BOLSA TACO 30X40 ( 20000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO010-001'",
+        "GLOSA": "CAJA PULL PACK 35X50 SIN PERFORACION CPACK ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO010-002'",
+        "GLOSA": "CAJA PULL PACK 35X50 SIN PERFORACION CPACK ( 700 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO010-003'",
+        "GLOSA": "CAJA PULL PACK 35X50 CON PERFORACION CPACK ( 700 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO010-004'",
+        "GLOSA": "CAJA PULL PACK 40X60 SIN PERFORACION CPACK ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO010-005'",
+        "GLOSA": "CAJA PULL PACK 40X60 CON PERFORACION CPACK ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO010-006'",
+        "GLOSA": "CAJA PULL PACK 35X50 CON PERFORACION CPACK (500UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.76359953704
+    },
+    {
+        "Producto": "'BO010-007'",
+        "GLOSA": "CAJA PULL PACK 35X50 ESPECIAL (500UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46064.387407407405
+    },
+    {
+        "Producto": "'BO011-001'",
+        "GLOSA": "BOLSA AL VACIO 40X60X0.8 ( 400 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO011-002'",
+        "GLOSA": "BOLSA AL VACIO 30X40X0.8 ( 800 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO011-003'",
+        "GLOSA": "BOLSA AL VACIO 22X32X0.8 ( 1500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO011-004'",
+        "GLOSA": "BOLSA AL VACIO 25X35X0.8 ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO011-005'",
+        "GLOSA": "BOLSA AL VACIO 20X30X0.8 ( 2000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO011-006'",
+        "GLOSA": "BOLSA AL VACIO 25X65X0.8 ( 600 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO012-001'",
+        "GLOSA": "BOLSA PREPICADA 15X25 CPACK ( 6 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO012-002'",
+        "GLOSA": "BOLSA PREPICADA 20X30 CPACK ( 4 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO012-003'",
+        "GLOSA": "BOLSA PREPICADA 25X35 CPACK ( 4 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO012-004'",
+        "GLOSA": "BOLSA PREPICADA 30X40 CPACK ( 2 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO012-005'",
+        "GLOSA": "BOLSA PREPICADA 35X50 CPACK ( 2 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO012-006'",
+        "GLOSA": "BOLSA PREPICADA 40X60 CPACK ( 2 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO012-007'",
+        "GLOSA": "BOLSA PREPICADA 50X70 CPACK ( 2 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO012-008'",
+        "GLOSA": "BOLSA PREPICADA 70X90 CPACK ( 2 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO012-009'",
+        "GLOSA": "BOLSA  PREPICADA LAMINA 20X30 CPACK ( 4 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO012-010'",
+        "GLOSA": "BOLSA PREPICADA LAMINA 30X20 CPACK ( 2 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO012-011'",
+        "GLOSA": "BOLSA PREPICADO 30X35 CPACK (4UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.75760416667
+    },
+    {
+        "Producto": "'BO012-012'",
+        "GLOSA": "BOLSA PREPICADO 60X90 CPACK (2UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.758518518516
+    },
+    {
+        "Producto": "'BO012-013'",
+        "GLOSA": "BOLSA PREPICADA LAMINA 40X60 (2UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46062.760625
+    },
+    {
+        "Producto": "'BO012-014'",
+        "GLOSA": "BOLSA PREPICADA 60X100",
+        "FechaVigencia": 46023,
+        "FechaModif": 46065.451944444445
+    },
+    {
+        "Producto": "'BO013-001'",
+        "GLOSA": "BOLSA BASURA ROLLO 50X70 ( 80X10 )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO013-002'",
+        "GLOSA": "BOLSA BASURA ROLLO 70X90 ( 40X10 )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO013-003'",
+        "GLOSA": "BOLSA BASURA ROLLO 80X110 ( 20X10)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BO013-004'",
+        "GLOSA": "BOLSA BASURA ROLLO 90X120 ( 25X10)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BR001-001'",
+        "GLOSA": "BROCHETA 12 CMS 3 MM ( 200X90)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BR001-002'",
+        "GLOSA": "BROCHETA 15 CMS 3MM ( 200X90)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BR001-003'",
+        "GLOSA": "BROCHETA 20 CMS 3MM  ( 200X90)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BR001-004'",
+        "GLOSA": "BROCHETA 25 CMS 3MM  ( 200X90)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BR001-005'",
+        "GLOSA": "BROCHETA 30 CMS 3MM  (130X90)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BR001-006'",
+        "GLOSA": "BROCHETA 35 CMS 4MM  ( 100X50)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BR001-007'",
+        "GLOSA": "BROCHETA 40 CMS 5MM (70X50)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BR002-001'",
+        "GLOSA": "MONDADIENTES  (500X100)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BR003-001'",
+        "GLOSA": "CUCHARA MADERA 16 CMS  (10X100)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BR003-002'",
+        "GLOSA": "TENEDOR MADERA 16 CMS (10X100)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BR003-003'",
+        "GLOSA": "CUCHILLO MADERA 16 CMS (10X100)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'BR003-004'",
+        "GLOSA": "CUCHARA MADERA DE TE 11 CMS  (20X100)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA001-001'",
+        "GLOSA": "PLATO CARTON  N1 CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA001-002'",
+        "GLOSA": "PLATO CARTON  N2 CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA001-003'",
+        "GLOSA": "PLATO  CARTON N3 CPACK  ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA002-001'",
+        "GLOSA": "CANOA CHICA CARTON CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA002-002'",
+        "GLOSA": "CANOA GRANDE CARTON CPACK ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA003-001'",
+        "GLOSA": "CANASTO CARTON 00  CPACK (1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA003-002'",
+        "GLOSA": "CANASTO  CARTON 0 CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA003-003'",
+        "GLOSA": "CANASTO CARTON 1 CPACK ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-001'",
+        "GLOSA": "CAJA PAPA CARTON  0 CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-002'",
+        "GLOSA": "CAJA PAPA CARTON  1 CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-003'",
+        "GLOSA": "CAJA  PAPA CARTON   2 CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-004'",
+        "GLOSA": "CAJA  PAPA CARTON   3 ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-005'",
+        "GLOSA": "CAJA CONO PAPA CARTON CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-006'",
+        "GLOSA": "CAJA PAPA MC CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-007'",
+        "GLOSA": "CAJA POLLO CARTON CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-008'",
+        "GLOSA": "CAJA  B1 CARTON CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-009'",
+        "GLOSA": "CAJA  B2 CARTON CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-010'",
+        "GLOSA": "CAJA B3 CARTON CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-011'",
+        "GLOSA": "CAJA B4 CARTON CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-012'",
+        "GLOSA": "CAJA  B6 CARTON CAPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-013'",
+        "GLOSA": "CAJA  G1 CARTON CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-014'",
+        "GLOSA": "CAJA G2 CARTON CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-015'",
+        "GLOSA": "CAJA COMPLETO XL CARTON CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-016'",
+        "GLOSA": "CAJA PORTA SANDWICH CARTON CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-017'",
+        "GLOSA": "CAJA  CARTON TARTALETA CHICA CPACK ( 50 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-018'",
+        "GLOSA": "CAJA CARTON  TARTALETA GRANDE CPACK ( 50 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-019'",
+        "GLOSA": "CAJA CARTON TARTALETA GRANDE CPACK ( 50 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-020'",
+        "GLOSA": "CAJA CARTON TORTA CHICA CPACK ( 50 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-021'",
+        "GLOSA": "CAJA CARTON TORTA MEDIANA CPACK  ( 50 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-022'",
+        "GLOSA": "CAJA CARTON TORTA GRANDE CPACK ( 50 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'CA004-028'",
+        "GLOSA": "COMPLETERO CHICO DE BAGASSE NAT. (1X500)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46090.43599537037
+    },
+    {
+        "Producto": "'CA004-029'",
+        "GLOSA": "COMPLETERO GRANDES DE BAGASSE NAT. (1X200)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46090.43765046296
+    },
+    {
+        "Producto": "'DE001-001'",
+        "GLOSA": "BOLSA RI\u00d1ON CHICA 28X15X28 CPACK ( 300 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'DE001-002'",
+        "GLOSA": "BOLSA RI\u00d1ON MEDIANA 28X15X36 CPACK( 300 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'DE001-003'",
+        "GLOSA": "BOLSA RI\u00d1ON GRANDE 28X15X41 CPACK ( 300 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'DE001-004'",
+        "GLOSA": "BOLSA RI\u00d1ON GRANDE 32X18X32 CPACK ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'DE002-001'",
+        "GLOSA": "PIZZA CHICA  NATURAL 25X25 CPACK ( 50 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46076.80898148148
+    },
+    {
+        "Producto": "'DE002-002'",
+        "GLOSA": "PIZZA MEDIANA NATURAL 32X32 CPACK  ( 50 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'DE002-003'",
+        "GLOSA": "PIZZA GRANDE NATURAL 38X38 CPACK ( 50 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-001'",
+        "GLOSA": "ENVASE PLASTICO DOMO 16 OZ ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-002'",
+        "GLOSA": "ENVASE PLASTICO DOMO 32 OZ  ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-003'",
+        "GLOSA": "ENVASE PLASTICO DOMO 48 OZ  ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-004'",
+        "GLOSA": "ENVASE PLASTICO  DELI 8 OZ DARNEL ( 300 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-005'",
+        "GLOSA": "ENVASE PLASTICO  DELI 16 OZ DARNEL ( 225 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-006'",
+        "GLOSA": "ENVASE PLASTICO  DELI 32 OZ BVPACK ( 240 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-007'",
+        "GLOSA": "ENVASE  PLASTICO 32 OZ  ( 250 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-008'",
+        "GLOSA": "POTE PLASTICO 32 OZ TRANSPARENTE ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-009'",
+        "GLOSA": "POTE PLASTICOS 24 OZ TRANSPARENTE (500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-010'",
+        "GLOSA": "ENVASE PLASTICO MICROONDIABLE CON DIVISION ( 300 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-011'",
+        "GLOSA": "ENVASE PLASTICO MICROONDIABLE SIN DIVISION ( 300 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-012'",
+        "GLOSA": "BANDEJA CON 4 DIVISIONES TUGOU (100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-013'",
+        "GLOSA": "COPA GARZA (300 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-014'",
+        "GLOSA": "GELATINERO SAN GABRIEL (1000 UXC )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-015'",
+        "GLOSA": "POTE AVION SAN GABRIEL",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-016'",
+        "GLOSA": "COPA GELATERA  (1600UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-017'",
+        "GLOSA": "CLAMSHELL CANALLA ( 420 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-018'",
+        "GLOSA": "CLAMSHELL KILO NORMAL (360 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-019'",
+        "GLOSA": "CLAMSHELL MEDIO NORMAL (500UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-020'",
+        "GLOSA": "CLAMSHELL KILO FALSO   ( 440 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-021'",
+        "GLOSA": "CLAMSHELL MEDIO FALSO (400UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-022'",
+        "GLOSA": "CLAMSHELL 5050 NO VENTILADO INTEGRITY (600UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-023'",
+        "GLOSA": "CLMASHELL 3535 NO VENTILADO INTEGRITY ( 600 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-024'",
+        "GLOSA": "FACETADO CON TAPA 200ML (600UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-025'",
+        "GLOSA": "FACETADO CON TAPA 250 ML (600UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-026'",
+        "GLOSA": "POTE BISAGRA 40 8 DL PAN PACIFIC (570 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-027'",
+        "GLOSA": "POTE BISAGRA  40-8 LPD INTEGRITY (600 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-028'",
+        "GLOSA": "POTE BISAGRA 40-8 DL PAN PACIFIC ( 5700UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-029'",
+        "GLOSA": "POTE BISAGRA 40-12 FL PAN PACIFIC ( 570 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-030'",
+        "GLOSA": "POTE BISAGRA 40-12 DL INTEGRITY ( 540 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-031'",
+        "GLOSA": "POTE BISAGRA 40-16 DL PAN PACIFIC ( 480 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-032'",
+        "GLOSA": "POTE BISAGRA 40-16 FL PAN PACIFIC( 480 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP001-044'",
+        "GLOSA": "ENVASE PLASTICO PP DELI 12 OZ CON TAPA CPACK (500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46072.597349537034
+    },
+    {
+        "Producto": "'EP001-045'",
+        "GLOSA": "ENVASE PLASTICO PP DELI 16 OZ CON TAPA CPACK (500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46072.59887731481
+    },
+    {
+        "Producto": "'EP001-046'",
+        "GLOSA": "ENVASE PLASTICO PP DELI 24 OZ CON TAPA CPACK (500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46072.59976851852
+    },
+    {
+        "Producto": "'EP001-047'",
+        "GLOSA": "ENVASE PLASTICO PP DELI 32 OZ CON TAPA CPACK (500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46072.60046296296
+    },
+    {
+        "Producto": "'EP002-001'",
+        "GLOSA": "CUCHARA GARZA STERLING ( 10X100)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP002-002'",
+        "GLOSA": "CUCHARA PLASTICA CPACK  ( 10X100)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP002-003'",
+        "GLOSA": "CUCHARA PLASTICA SOPERA CPACK (10X100UNID)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP002-004'",
+        "GLOSA": "TENEDOR PLASTICO CPACK ( 10X100)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP002-005'",
+        "GLOSA": "CUCHILLO PLASTICO CPACK ( 10X100)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP002-006'",
+        "GLOSA": "CUCHARA PLASTICA  DE TE INKA  ( 100X100)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP002-007'",
+        "GLOSA": "CUCHARA PLASTICA COLORES  ( 6X1000)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP002-008'",
+        "GLOSA": "CUCHARA PLASTICA INKA CPACK 125 MM (20X100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46084.494525462964
+    },
+    {
+        "Producto": "'EP002-009'",
+        "GLOSA": "CUCHARA PLASTICA DE HELADO CPACK 75 MM (50X100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46084.49699074074
+    },
+    {
+        "Producto": "'EP003-001'",
+        "GLOSA": "ENVASE  MIEL 250 GR  ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP003-002'",
+        "GLOSA": "ENVASE  MIEL 500 GR  ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP003-003'",
+        "GLOSA": "ENVASE  MIEL 1 KILO ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'EP003-007'",
+        "GLOSA": "GA 60 TORTA ALTA BASE NEGRA",
+        "FechaVigencia": 46023,
+        "FechaModif": 46049.3806712963
+    },
+    {
+        "Producto": "'FI0001-014'",
+        "GLOSA": "FILM 300 METROS ROLLO  CPACK (10UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46080.49621527778
+    },
+    {
+        "Producto": "'FI001-001'",
+        "GLOSA": "FILM  100  METROS CPACK ( 20 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'FI001-002'",
+        "GLOSA": "FILM  30  METROS CPACK ( 50 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'FI001-003'",
+        "GLOSA": "FILM 300 METROS ESTUCHE  CPACK ( 10 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'FI001-004'",
+        "GLOSA": "FILM  300 METROS ROLLO CPACK ( 10 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'FI001-005'",
+        "GLOSA": "FILM 500 METROS ROLLO CPACK ( 6 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'FI001-006'",
+        "GLOSA": "FILM  30X1400 ROLLO CPACK ( 1 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'FI001-007'",
+        "GLOSA": "FILM  38X1400 ROLLO CPACK ( 1 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'FI001-008'",
+        "GLOSA": "FILM  45X1400 ROLLO CPACK ( 1 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'FI001-009'",
+        "GLOSA": "FILM PALETIZADOR TRANSPARENTE CPACK ( 6 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'FI001-010'",
+        "GLOSA": "FILM PALETIZADOR NEGRO CPACK ( 6 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'FI001-013'",
+        "GLOSA": "FILM 300 METROS ECO ROLLO (6UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46080.48982638889
+    },
+    {
+        "Producto": "'HI001-001'",
+        "GLOSA": "GUANTE NITRILO COLOR AZUL TALLA S CPACK  ( 10 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI001-002'",
+        "GLOSA": "GUANTE NITRILO COLOR AZUL TALLA M CPACK ( 10 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI001-003'",
+        "GLOSA": "GUANTE NITRILO COLOR AZUL TALLA L CPACK ( 10 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI001-004'",
+        "GLOSA": "GUANTE NITRILO COLOR NEGRO TALLA S  CPACK ( 10 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI001-005'",
+        "GLOSA": "SERVILLETA LUNCH CPACK ( 20 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI001-006'",
+        "GLOSA": "GUANTE NITRILO COLOR NEGRO TALLA L CPACK ( 10 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI001-007'",
+        "GLOSA": "GUANTE NITRILO COLOR NEGRO TALLA XL CAPCK ( 10 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI001-008'",
+        "GLOSA": "GUANTE VINILO TALLA S CPACK ( 10 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI001-009'",
+        "GLOSA": "GUANTE VINILO TALLA M CPACK ( 10 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI001-010'",
+        "GLOSA": "GUANTE VINILO TALLA L CPACK ( 10 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI001-011'",
+        "GLOSA": "GUANTE LATEX TALLA S ( 10 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI001-012'",
+        "GLOSA": "GUANTE LATEX TALLA M ( 10 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI001-013'",
+        "GLOSA": "GUANTE LATEX TALLA L ( 10 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI001-014'",
+        "GLOSA": "GUANTE TACO ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI002-001'",
+        "GLOSA": "REDECILLA NEGRA CPACK ( 10 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI002-002'",
+        "GLOSA": "COFIA BLANCA CPACK ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI002-003'",
+        "GLOSA": "COFIA NEGRA CPACK ( 10 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI003-001'",
+        "GLOSA": "CONFORT INDUSTRIAL CPACK ( 6 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI003-002'",
+        "GLOSA": "TOALLA JUMBO 180 METROS PREPICADA CPACK ( 2 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI003-003'",
+        "GLOSA": "TOALLA JUMBO 180 METROS CONTINUA CPACK ( 2 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI003-004'",
+        "GLOSA": "TOALLA JUMBO 250 MTS CONTINUA CPACK (2UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI003-005'",
+        "GLOSA": "TOALLA INTERFOLIADA CPACK ( 16 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'HI003-006'",
+        "GLOSA": "SERVILLETA CPACK 300 UNDS CPACK ( 16 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR001-001'",
+        "GLOSA": "BOWL KRAFT 500 ML CON TAPA ( 300 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR001-002'",
+        "GLOSA": "BOW KRAFT 750 ML CON TAPA  ( 300 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR001-003'",
+        "GLOSA": "BOWL KRAFT 1000 ML CON TAPA ( 300 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR001-004'",
+        "GLOSA": "BOWL KRAFT 1300 ML CON TAPA ( 300 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR002-001'",
+        "GLOSA": "ROLLO PAPEL  KRAFT 20 CMS CPACK ( 1UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR002-002'",
+        "GLOSA": "ROLLO PAPEL KRAFT 40 CMS CPACK  ( 1 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR002-003'",
+        "GLOSA": "ROLLO PAPEL  KRAFT 57 CMS CPACK ( 1 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR003-001'",
+        "GLOSA": "SACO KRAFT BLANCO  0.125 KILOS CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR003-002'",
+        "GLOSA": "SACO KRAFT BLANCO 0.25 KILOS CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR003-003'",
+        "GLOSA": "SACO KRAFT BLANCO 0.50 KILOS CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR003-004'",
+        "GLOSA": "SACO KRAFT BLANCO 1 KILO CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR003-005'",
+        "GLOSA": "SACO KRAFT BLANCO 2 KILO CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR003-006'",
+        "GLOSA": "SACO KRAFT 0.25 CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR003-007'",
+        "GLOSA": "SACO KRAFT 0.75 CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR003-008'",
+        "GLOSA": "SACO KRAFT 1 KILO CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR003-009'",
+        "GLOSA": "SACO KRAFT 2 KILO CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR003-010'",
+        "GLOSA": "SACO KRAFT 3 KILO CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR003-011'",
+        "GLOSA": "SACO KRAFT 4 KILO CPACK ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR003-012'",
+        "GLOSA": "SACO KRAFT 5 KILO CPACK( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR003-013'",
+        "GLOSA": "SACO KRAFT 6 KILO CPACK ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR003-014'",
+        "GLOSA": "SACO KRAFT 7 KILO CPACK ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'KR003-015'",
+        "GLOSA": "SACO KRAFT 8 KILO CPACK  ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'MP_0010'",
+        "GLOSA": "CARTULINA DIMENSIONADA",
+        "FechaVigencia": 46023,
+        "FechaModif": 46072.44181712963
+    },
+    {
+        "Producto": "'MP_0011'",
+        "GLOSA": "CARTULINA REVERSO BLANCO",
+        "FechaVigencia": 46023,
+        "FechaModif": 46072.443506944444
+    },
+    {
+        "Producto": "'MP_PLAS001'",
+        "GLOSA": "POLIETILENO DE ALTA (PALLET DE 55 SACOS X 25 KG)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46064.48175925926
+    },
+    {
+        "Producto": "'MP_PLAS002'",
+        "GLOSA": "POLIETILENO DE ALTA (PALLET DE 60 SACOS X 25 KG)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46064.48302083334
+    },
+    {
+        "Producto": "'MP_PLAS003'",
+        "GLOSA": "POLIETILENO LINEAL (PALLET 55 SACOS X 25 KG)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46064.483923611115
+    },
+    {
+        "Producto": "'MP_PLAS004'",
+        "GLOSA": "POLIETILENO LINEAL (PALLET DE 60 SACOS X 25 KG)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46064.484502314815
+    },
+    {
+        "Producto": "'MP_PLAS005'",
+        "GLOSA": "POLIETILENO LINEAL (PALLET DE 40 SACOS X 25 KG)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46064.48515046296
+    },
+    {
+        "Producto": "'MPPLAS003-010'",
+        "GLOSA": "HDPE RECICLADO VERDE (25 KG)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46076.43525462963
+    },
+    {
+        "Producto": "'MPPLAS003-011'",
+        "GLOSA": "HDPE RECICLADO AZUL (25 KG)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46076.43601851852
+    },
+    {
+        "Producto": "'MPPLAS003-012'",
+        "GLOSA": "HDPE RECICLADO NATURAL (25 KG)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46076.43753472222
+    },
+    {
+        "Producto": "'OT001-001'",
+        "GLOSA": "MALLA 1K VERDE ( 1X2000)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-002'",
+        "GLOSA": "MALLA 1K AMARILLA ( 1X2000)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-003'",
+        "GLOSA": "MALLA 1K ROJA ( 1X2000)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-004'",
+        "GLOSA": "MALLA 2K VERDE ( 1X2000 )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-005'",
+        "GLOSA": "MALLA 2K ROJA ( 1X2000 )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-006'",
+        "GLOSA": "MALLA 2K AMARILLA ( 1X2000 )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-007'",
+        "GLOSA": "MALLA 3K ROJA ( 1X2000 )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-008'",
+        "GLOSA": "MALLA 3K VERDE ( 1X2000 )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-009'",
+        "GLOSA": "MALLA 3K AMARILLA ( 1X2000 )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-010'",
+        "GLOSA": "ELASTICO COLORES NUMERO 55 ( 50X500)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-011'",
+        "GLOSA": "ELASTICO BILLETES NUMERO 60 ( 50X500)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-012'",
+        "GLOSA": "ELASTICO CHAPE NUMERO 19 ( 50X500)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-013'",
+        "GLOSA": "ELASTICO ESPARRAGO NUMERO 50 ( 50X500)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-014'",
+        "GLOSA": "ELASTICO CAMISETA NUMERO 30 ( 50X500)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-015'",
+        "GLOSA": "ROLLO TRANSBANK ( 320 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-016'",
+        "GLOSA": "ROLLO TERMICO 80X80 ( 60 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-017'",
+        "GLOSA": "CINTA DE EMBALAJE 100 METROS ( 120 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-018'",
+        "GLOSA": "CINTA DE EMBALAJE 300 METROS ( 60 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-019'",
+        "GLOSA": "SCOTCH CHICO REGALO ( 400 UXC )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-020'",
+        "GLOSA": "PITA PLASTICA ( 15 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-021'",
+        "GLOSA": "BORRADOR GARZON ( 40 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-022'",
+        "GLOSA": "BORRADOR GARZON AUTOCOPIATIVO ( 40 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-023'",
+        "GLOSA": "VALE VOTO ( 150 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-024'",
+        "GLOSA": "VALE POR ( 40 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-025'",
+        "GLOSA": "POTE POLIPAPEL BLANCO 6 OZ ( 1000 UXC )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-026'",
+        "GLOSA": "POTE POLIPAPEL BLANCO 4.5 OZ ( 1000 UXC )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-027'",
+        "GLOSA": "MASCARILLA BLANCA ( 40X50)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-028'",
+        "GLOSA": "COLACION CON DIVISION BIODEGRADABLE ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'OT001-035'",
+        "GLOSA": "CONOS CON PAPEL DIARIO",
+        "FechaVigencia": 46023,
+        "FechaModif": 46071.65515046296
+    },
+    {
+        "Producto": "'PL000-001'",
+        "GLOSA": "ENVASE TERMICO  P-1 DARNEL   ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-002'",
+        "GLOSA": "ENVASE TERMICO T-1 DARNEL  ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-003'",
+        "GLOSA": "MARMITA DARNEL ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-004'",
+        "GLOSA": "POTE TERMICO SOPERO  ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-005'",
+        "GLOSA": "BANDEJA TERMICA  S1 DARNEL  ( 400 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-006'",
+        "GLOSA": "BANDEJA TERMICA  S2 DARNEL ( 400 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-007'",
+        "GLOSA": "BANDEJA TERMICA  S4 DARNEL  ( 400 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-008'",
+        "GLOSA": "BANDEJA TERMICA   S8 DARNEL ( 400 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-009'",
+        "GLOSA": "BANDEJA TERMICA  S10 DARNEL ( 400 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-010'",
+        "GLOSA": "ENVASE TERMICO COMPLETO CHICO  DARNEL ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-011'",
+        "GLOSA": "ENVASE TERMICO COMPLETO CHICO  PAMOLSA ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-012'",
+        "GLOSA": "ENVASE TERMICO COMPLETO CHICO SAN GABRIEL ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-013'",
+        "GLOSA": "ENVASE TERMICO COMPLETO GRANDE PAMOLSA ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-014'",
+        "GLOSA": "ENVASE TERMICO COMPLETO GRANDE  DARNEL ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-015'",
+        "GLOSA": "ENVASE TERMICO HAMBURGESERO PAMOLSA ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-016'",
+        "GLOSA": "ENVASE TERMICO COLACION  J2M DARNEL ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-017'",
+        "GLOSA": "ENVASE TERMICO COLACION  J1M DARNEL ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-018'",
+        "GLOSA": "ENVASE TERMICO COLACION  JL1 DARNEL ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-019'",
+        "GLOSA": "ENVASE TERMICO COLACION  JL1  SAN GABRIEL ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-020'",
+        "GLOSA": "ENVASE TERMICO MARMITA  PAMOLSA  ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-021'",
+        "GLOSA": "ENVASE TERMICO MARMITA  CPACK  ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-022'",
+        "GLOSA": "ENVASE TERMICO  CT1 PAMOLSA  ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-023'",
+        "GLOSA": "ENVASE TERMICO  CT2 PAMOLSA ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-024'",
+        "GLOSA": "ENVASE TERMICO  CT3 PAMOLSA ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-025'",
+        "GLOSA": "ENVASE TERMICO CT5 SIN DIVISION  PAMOLSA ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-026'",
+        "GLOSA": "ENVASE TERMICO CT5 CON DIVISION PAMOLSA ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-027'",
+        "GLOSA": "ENVASE TERMICO  CT6 DARNEL ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-028'",
+        "GLOSA": "PLATO TERMICO 18 CMS DARNEL ( 480 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-029'",
+        "GLOSA": "PLATO TERMICO 26 CMS DARNEL( 480 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-030'",
+        "GLOSA": "PLATO TERMICO 28 CMS DARNEL ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'PL000-031'",
+        "GLOSA": "ENVASE TERMICO COLACION 1\/4 POLLO CPACK ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46055.57009259259
+    },
+    {
+        "Producto": "'PL000-034'",
+        "GLOSA": "ENVASE TERMICO 1\/4 DE POLLO ECO CPACK 8X25 (200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46071.769733796296
+    },
+    {
+        "Producto": "'RE001-001'",
+        "GLOSA": "ENVASE PLASTICO 1025-5 INTEGRITY  ( 70 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-002'",
+        "GLOSA": "ENVASE PLASTICO 1025-4 INTEGRITY ( 70 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-003'",
+        "GLOSA": "ENVASE PLASTICO 1025-3 INTEGRITY  ( 70 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-004'",
+        "GLOSA": "ENVASE PLASTICO  98-5 INTEGRITY  ( 70 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-005'",
+        "GLOSA": "ENVASE PLASTICO 98-45 INTEGRITY  ( 70 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-006'",
+        "GLOSA": "ENVASE PLASTICO  99-2 INTEGRITY ( 70 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-007'",
+        "GLOSA": "ENVASE PLASTICO  909-3  INTEGRITY  ( 70 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-008'",
+        "GLOSA": "ENVASE PLASTICO BRAZO DE REINA INTEGRITY ( 70 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-009'",
+        "GLOSA": "ENVASE PLASTICO  GA- 60 GALVANOTEK ( 50 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-010'",
+        "GLOSA": "ENVASE PLASTICO  GA- 70  GALVANOTEK ( 20 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-011'",
+        "GLOSA": "ENVASE PLASTICO 7187-B  ( 800 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-012'",
+        "GLOSA": "ENVASE PLASTICO 7187-A  ( 800 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-013'",
+        "GLOSA": "ENVASE PLASTICO 7189-A  ( 600 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-014'",
+        "GLOSA": "ENVASE PLASTICO TRIANGULAR 11X7  ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-015'",
+        "GLOSA": "ENVASE PLASTICO TRIANGULAR  11X5 ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-016'",
+        "GLOSA": "ENVASE PLASTICO  7190 ( 600 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-017'",
+        "GLOSA": "ENVASE PLASTICO GA-18  GALVANOTEK  ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-018'",
+        "GLOSA": "ENVASE PLASTICO 242 ( 900 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-019'",
+        "GLOSA": "ENVASE PLASTICO 233-S ( 600 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-020'",
+        "GLOSA": "ENVASE PLASTICO 244  ( 400 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-021'",
+        "GLOSA": "ENVASE PLASTICO 244 AA ( 400 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-022'",
+        "GLOSA": "ENVASE PLASTICO 401 A ( 400 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-023'",
+        "GLOSA": "ENVASE PLASTICO 401 AA  ( 400 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-024'",
+        "GLOSA": "ENVASE PLASTICO 161 (1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-025'",
+        "GLOSA": "ENVASE PLASTICO 143 ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-026'",
+        "GLOSA": "ENVASE PLASTICO 142  ( 400 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE001-027'",
+        "GLOSA": "ENVASE PLASTICO 055 ( 375 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE002-001'",
+        "GLOSA": "MUFFIN X 1  ( 600 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE002-002'",
+        "GLOSA": "MUFFIN X 4  ( 600 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE002-003'",
+        "GLOSA": "MUFFIN X 6  ( 240 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE003-001'",
+        "GLOSA": "PLATO PLASTICO 18 CMS  ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE003-002'",
+        "GLOSA": "PLATO PLASTICO 22 CMS ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-001'",
+        "GLOSA": "BANDEJA RECTANGULAR CARTULINA N1  ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-002'",
+        "GLOSA": "BANDEJA RECTANGULAR CARTULINA N2  ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-003'",
+        "GLOSA": "BANDEJA RECTANGULAR CARTULINA N3  ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-004'",
+        "GLOSA": "BANDEJA RECTANGULAR CARTULINA N4  ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-005'",
+        "GLOSA": "BANDEJA RECTANGULAR CARTULINA N5  ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-006'",
+        "GLOSA": "BANDEJA RECTANGULAR CARTULINA N6 ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-007'",
+        "GLOSA": "BANDEJA RECTANGULAR CARTULINA N7 ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-008'",
+        "GLOSA": "BANDEJA RECTANGULAR CARTULINA N8  ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-009'",
+        "GLOSA": "BANDEJA RECTANGULAR CARTULINA N9 ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-010'",
+        "GLOSA": "BANDEJA RECTANGULAR CARTULINA N10 ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-011'",
+        "GLOSA": "BANDEJA RECTANGULAR CARTULINA N11  ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-012'",
+        "GLOSA": "BANDEJA RECTANGULAR CARTULINA N12 ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-013'",
+        "GLOSA": "BANDEJA RECTANGULAR CARTULINA N13 ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-014'",
+        "GLOSA": "BANDEJA RECTANGULAR CARTULINA N14  ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-015'",
+        "GLOSA": "BANDEJA REDONDA CARTULINA N4  ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-016'",
+        "GLOSA": "BANDEJA REDONDA CARTULINA N5  ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-017'",
+        "GLOSA": "BANDEJA REDONDA CARTULINA N6  ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-018'",
+        "GLOSA": "BANDEJA REDONDA CARTULINA N7  ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-019'",
+        "GLOSA": "BANDEJA REDONDA CARTULINA N8 ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RE004-020'",
+        "GLOSA": "BANDEJA REDONDA CARTULINA N9 ( 100 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RP001-001'",
+        "GLOSA": "RESMAS PAPEL KRAFT 80X100 CPACK( 400 HOJAS )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RP001-002'",
+        "GLOSA": "RESMA PAPEL MANTEQUILLA 80X100 CPACK ( 500 HOJAS )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RP001-003'",
+        "GLOSA": "RESMA PAPEL BALANZA 20X30 CAPCK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RP001-004'",
+        "GLOSA": "RESMA PAPEL 3.5  KILOS CPACK",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RP001-005'",
+        "GLOSA": "RESMA PAPEL 4  KG 40X60 CPACK",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RP001-006'",
+        "GLOSA": "RESMA CARTA 500 HOJAS PAPER ONE  ( 10 UXC )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'RP001-007'",
+        "GLOSA": "RESMA PAPEL MANTEQUILLA 75X100 CPACK ( 500 HOJAS )",
+        "FechaVigencia": 46023,
+        "FechaModif": 46057.5090162037
+    },
+    {
+        "Producto": "'SU001-001'",
+        "GLOSA": "ENVASE PLASTICO SUSHI  2 INTEGRITY  ( 200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46076.81810185185
+    },
+    {
+        "Producto": "'SU001-002'",
+        "GLOSA": "ENVASE PLASTICO SUSHI 3 INTEGRITY  ( 140 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46076.81340277778
+    },
+    {
+        "Producto": "'SU001-003'",
+        "GLOSA": "ENVASE PLASTICO  243  ( 600 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'SU001-004'",
+        "GLOSA": "ENVASE PLASTICO  607 A ( 900 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'SU001-005'",
+        "GLOSA": "ENVASES PLASTICO 247 DEANDESPAC (400UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'SU002-001'",
+        "GLOSA": "PALO SUSHI ( 30X100)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'SU003-001'",
+        "GLOSA": "POTE DEGUSTACION 0.75 OZ CON TAPA CPACK ( 2500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'SU003-002'",
+        "GLOSA": "POTE DEGUSTACION 1 OZ CON TAPA CPACK ( 2500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'SU003-003'",
+        "GLOSA": "POTE DEGUSTACION 1 .5OZ CON TAPA CPACK ( 2500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'SU003-004'",
+        "GLOSA": "POTE DEGUSTACION 2 OZ CON TAPA  CPACK ( 2500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'SU003-005'",
+        "GLOSA": "POTE DEGUSTACION 5.5 OZ CON TAPA CAPCK (2500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'SU003-006'",
+        "GLOSA": "POTE DEGUSTACION 3.25 OZ CON TAPA CPACK ( 2500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'SU004-001'",
+        "GLOSA": "PAPEL ANTIGRASA  CUADRADO ROJO CPACK  ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'SU004-002'",
+        "GLOSA": "PAPEL ANTIGRASA CUADRADO NEGRO CPACK  ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'SU004-003'",
+        "GLOSA": "PAPEL ANTIGRASA DIARIO CPACK  ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA001-001'",
+        "GLOSA": "VASO PLASTICO  PAMOLSA   3 OZ ( 7300 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46035.61329861111
+    },
+    {
+        "Producto": "'VA001-002'",
+        "GLOSA": "VASO PLASTICO  PAMOLSA  6.5 OZ ( 6000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46035
+    },
+    {
+        "Producto": "'VA001-003'",
+        "GLOSA": "VASO PLASTICO  PAMOLSA 10 OZ ( 2800 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46035
+    },
+    {
+        "Producto": "'VA001-004'",
+        "GLOSA": "VASO PLASTICO VACAN 10 OZ ( 2500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46035
+    },
+    {
+        "Producto": "'VA001-005'",
+        "GLOSA": "VASO PLASTICO PAMOLSA 12 OZ ( 2800 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46035
+    },
+    {
+        "Producto": "'VA001-006'",
+        "GLOSA": "VASO PLASTICO PAMOLSA 14 OZ ( 1600 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46035
+    },
+    {
+        "Producto": "'VA001-007'",
+        "GLOSA": "VASO PLASTICO PAMOLSA  16 OZ ( 1600 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46035
+    },
+    {
+        "Producto": "'VA001-008'",
+        "GLOSA": "TAPA VASO PAMOLSA 10-12 OZ ( 2000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46035
+    },
+    {
+        "Producto": "'VA001-009'",
+        "GLOSA": "TAPA VASO PAMOLSA 14-16 OZ ( 1200 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46035
+    },
+    {
+        "Producto": "'VA001-010'",
+        "GLOSA": "VASO PLASTICO  VACAN 16 OZ ( 2250 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46035
+    },
+    {
+        "Producto": "'VA001-011'",
+        "GLOSA": "TAPA VASO VACAN 16 OZ ( 3000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46035
+    },
+    {
+        "Producto": "'VA001-012'",
+        "GLOSA": "VASO PLASTICO  ECONOMICO 16 OZ ( 2250 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46035
+    },
+    {
+        "Producto": "'VA001-013'",
+        "GLOSA": "TAPA VASO BKN 16 OZ ( 3000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46035
+    },
+    {
+        "Producto": "'VA001-015'",
+        "GLOSA": "VASO PLASTICO ROJO 16 OZ INSU (1000UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46050.59086805556
+    },
+    {
+        "Producto": "'VA002-001'",
+        "GLOSA": "BOMBILLA POLIPAPEL NEGRA  6 MM ( 25X400)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA002-002'",
+        "GLOSA": "BOMBILLA POLIPAPEL ALBIROJA 8 MM  ( 25X200)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA002-003'",
+        "GLOSA": "BOMBILLA POLIPAPEL  MULTICOLOR 6MM  ( 50X100)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA002-004'",
+        "GLOSA": "BOMBILLA POLIPAPEL NEGRA 6 MM ( 50X100)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA002-005'",
+        "GLOSA": "BOMBILLA POLIPAPEL BLANCA 6MM  ( 50X100)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA002-007'",
+        "GLOSA": "BOMBILLA PLASTICA MULTICOLOR 8 MM ( 50X100)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA002-008'",
+        "GLOSA": "BOMBILLA PLASTICA MULTICOLOR 10 MM ( 100X50)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA002-009'",
+        "GLOSA": "BOMBILLA PLASTICA MULTICOLOR 6 MM  ( 50X100)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA003-001'",
+        "GLOSA": "VASO ESPECIAL 9 OZ  CPACK 92 MM ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA003-002'",
+        "GLOSA": "VASO ESPECIAL 9 OZ  TUGOU ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA003-003'",
+        "GLOSA": "VASO ESPECIAL 12 OZ  CPACK 92 MM ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA003-004'",
+        "GLOSA": "VASO ESPECIAL 12 OZ  TUGOU ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA003-005'",
+        "GLOSA": "VASO ESPECIAL 16 OZ CPACK 92 MM ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA003-006'",
+        "GLOSA": "VASO ESPECIAL 16 OZ CPACK 98 MM ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA004-001'",
+        "GLOSA": "TAPA DOMO CON HOYO 9-12-16 OZ CPACK 92 MM   ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA004-002'",
+        "GLOSA": "TAPA DOMO CON HOYO 12 OZ TUGOU  ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA004-003'",
+        "GLOSA": "TAPA DOMO SIN HOYO 9-12-16 OZ CPACK 92 MM ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA004-004'",
+        "GLOSA": "TAPA DOMO SIN HOYO 12 OZ  TUGOU ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA004-005'",
+        "GLOSA": "TAPA DOMO CON HOYO 16 OZ CPACK  98 MM ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA004-006'",
+        "GLOSA": "TAPA DOMO CON HOYO 16 OZ TUGOU  ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA004-007'",
+        "GLOSA": "TAPA DOMO SIN HOYO 16 OZ  CPACK 98 MM ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA004-008'",
+        "GLOSA": "TAPA DOMO SIN HOYO 16 OZ TUGOU ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA004-009'",
+        "GLOSA": "TAPA PLANA SIN HOYO 92 MM TUGOU ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA004-010'",
+        "GLOSA": "TAPA PLANA CON HOYO 92 MM TUGOU ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA004-011'",
+        "GLOSA": "TAPA PLANA SIN HOYO 98 MM TUGOU ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA004-012'",
+        "GLOSA": "TAPA PLANA CON HOYO 98 MM TUGOU ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-001'",
+        "GLOSA": "VASO POLIPAPEL 6 OZ DISE\u00d1O CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-002'",
+        "GLOSA": "VASO POLIPAPEL 6 OZ DISENO TUGOU ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-003'",
+        "GLOSA": "VASO POLIPAPEL 8 OZ DISE\u00d1O CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-004'",
+        "GLOSA": "VASO POLIPAPEL 8 OZ DISE\u00d1O TUGOU ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-005'",
+        "GLOSA": "VASO POLIPAPEL 10 OZ DISE\u00d1O CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-006'",
+        "GLOSA": "VASO POLIPAPEL 12 OZ DISE\u00d1O TUGOU ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-007'",
+        "GLOSA": "VASO POLIPAPEL 12 OZ DISE\u00d1O CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-008'",
+        "GLOSA": "TAPA POLIPAPEL 6 OZ TUGOU ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-009'",
+        "GLOSA": "TAPA POLIPAPEL 8 OZ  CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-010'",
+        "GLOSA": "TAPA POLIPAPEL 8 OZ  TUGOU ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-011'",
+        "GLOSA": "TAPA POLIPAPEL 12 OZ CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-012'",
+        "GLOSA": "TAPA POLIPAPEL 12 OZ CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-013'",
+        "GLOSA": "VASO CORRUGADO NEGRO 8 OZ CPACK  ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-014'",
+        "GLOSA": "VASO CORRUGADO NEGRO  12 OZ CPACK  ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-015'",
+        "GLOSA": "VASO CORRUGADO PLOMO 8 OZ CPACK   ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-016'",
+        "GLOSA": "VASO CORRUGADO PLOMO  12 OZ CPACK  ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-017'",
+        "GLOSA": "VASO CORRUGADO CAFE 8 OZ CPACK ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-018'",
+        "GLOSA": "VASO CORRUGADO CAFE 12 OZ CPACK  ( 500 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-019'",
+        "GLOSA": "VASO CORRUGADO CAFE 16 OZ  TUGOU  ( 500 CC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-020'",
+        "GLOSA": "TAPA  CORRUGADO 8 OZ CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA005-021'",
+        "GLOSA": "TAPA  CORRUGADO 12 OZ CPACK ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA006-001'",
+        "GLOSA": "CUBRE VASO 8-10 OZ TUGOU  ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA006-002'",
+        "GLOSA": "CUBRE VASO 12-16 OZ  TUGOU   ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA007-001'",
+        "GLOSA": "PORTA VASO 2 CAVIDADES STERLING ( 600 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA007-002'",
+        "GLOSA": "PORTA VASO 4 CAVIDADES STERLING  ( 300 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA008-001'",
+        "GLOSA": "REVOLVEDOR DE MADERA 14 CMS TUGOU ( 5 X1000)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA008-002'",
+        "GLOSA": "REVOLVEDOR DE MADERA 17 CMS TUGOU ( 10 X1000)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA008-003'",
+        "GLOSA": "REVOLVEDOR PLASTICO  17 CMS TUGOU  ( 10 X500)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA009-001'",
+        "GLOSA": "VASO PLUMAVIT  6 OZ DART ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA009-002'",
+        "GLOSA": "VASO PLUMAVIT 8 OZ DART ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA009-003'",
+        "GLOSA": "VASO PLUMAVIT 10 OZ DART ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA009-004'",
+        "GLOSA": "TAPA  VASO 6 OZ DART  ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA009-005'",
+        "GLOSA": "TAPA VASO 8 OZ DART ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "'VA009-006'",
+        "GLOSA": "TAPA VASO 10 OZ DART ( 1000 UXC)",
+        "FechaVigencia": 46023,
+        "FechaModif": 46036
+    },
+    {
+        "Producto": "CA004-030",
+        "image": "img\/productos\/CA004-030.png",
+        "last_update": "2026-03-09 21:09:42",
+        "material_type": "papel",
+        "Nombre": "Disco 28 cms Duplex Blanco 720 grs.",
+        "material_fabricacion": "Cartulina Duplex Blanco 720 grs",
+        "funcion_producto": "Soporte para productos alimenticios",
+        "espesor": "",
+        "ancho": "28 cms",
+        "largo": "28 cms",
+        "color": "blanco",
+        "hd_porcentaje": "340",
+        "hd_fluidez": "",
+        "hd_densidad": "",
+        "lld_porcentaje": "",
+        "lld_fluidez": "",
+        "lld_densidad": "",
+        "peso_rollo": "2 Kg",
+        "altura_rollo": "",
+        "diametro": "",
+        "descripcion_embalaje": "100 unidades por paquete, envuelto en papel kraft"
+    }
+]

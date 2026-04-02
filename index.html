@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Fichas Técnicas | Camiplas</title>
+    <meta name="description"
+        content="Generador de fichas técnicas de productos a partir de listas de Excel. Herramienta interna de gestión de productos.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">📋</span>
+                <span class="logo-text">Camiplas <span>Fichas</span></span>
+            </div>
+            <div class="nav-actions">
+                <button id="addProduct" class="btn btn-secondary" style="margin-right: 10px;">
+                    <span class="icon">➕</span> Nuevo Producto
+                </button>
+                <button id="loadSystemExcel" class="btn btn-secondary" style="margin-right: 10px;">
+                    <span class="icon">📁</span> Cargar Sistema
+                </button>
+                <button id="uploadTrigger" class="btn btn-primary">
+                    <span class="icon">📤</span> Subir Excel
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="hero" style="padding: 2rem 0;">
+            <div style="margin-bottom: 25px;">
+                <img src="logo_camiplas.png" alt="Camiplas" style="height: 120px;">
+            </div>
+            <h1>Generador de Fichas Técnicas</h1>
+            <p>Gestiona y descarga las especificaciones oficiales de productos Camiplas.</p>
+        </header>
+
+        <section id="statsView" class="stats-grid hidden" style="margin-bottom: 30px;">
+            <div class="stat-card blue">
+                <div class="stat-icon">📊</div>
+                <div class="stat-content">
+                    <h3 id="statTotal">0</h3>
+                    <p>Total Importados</p>
+                </div>
+            </div>
+            <div class="stat-card green">
+                <div class="stat-icon">✅</div>
+                <div class="stat-content">
+                    <h3 id="statComplete">0</h3>
+                    <p>Con Ficha Técnica</p>
+                </div>
+            </div>
+            <div class="stat-card orange">
+                <div class="stat-icon">⚠️</div>
+                <div class="stat-content">
+                    <h3 id="statIncomplete">0</h3>
+                    <p>Pendientes de Datos</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="emptyState" class="empty-state">
+            <div class="empty-icon">📂</div>
+            <h2>No hay datos cargados</h2>
+            <p>Haz clic en el botón "Subir Excel" para comenzar con la lista de productos o "Cargar Sistema".</p>
+        </section>
+
+        <section id="dataView" class="data-view hidden">
+            <div class="view-header" style="flex-wrap: wrap; gap: 15px;">
+                <div style="flex: 1; min-width: 250px;">
+                    <h2 style="margin-bottom: 5px;">Productos Importados</h2>
+                    <input type="text" id="adminSearch" class="form-input"
+                        placeholder="🔍 Filtrar por código, nombre o familia..."
+                        style="width: 100%; max-width: 400px; padding: 0.5rem 1rem;">
+                </div>
+                <div class="view-actions">
+                    <button id="downloadAll" class="btn btn-secondary">Descargar Todos (PDF)</button>
+                    <button id="clearData" class="btn btn-danger-outline">Limpiar</button>
+                    <a href="user.html" target="_blank" class="btn btn-secondary">Vista Pública 👁️</a>
+                </div>
+            </div>
+            <div class="table-container card">
+                <table id="productTable">
+                    <thead>
+                        <tr>
+                            <th>Código Interno</th>
+                            <th>Nombre del Producto</th>
+                            <th>Categoría</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="productBody">
+                        <!-- Items injected here -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal for Excel Upload -->
+    <div id="uploadModal" class="modal">
+        <div class="modal-content glass">
+            <div class="modal-header">
+                <h3>Importar Productos</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="drop-zone" id="dropZone">
+                    <div class="drop-icon">📊</div>
+                    <p>Arrastra tu archivo Excel aquí o <span>haz clic para buscar</span></p>
+                    <input type="file" id="fileInput" accept=".xlsx, .xls" hidden>
+                    <div id="fileName" class="file-name"></div>
+                </div>
+                <div class="upload-instructions">
+                    <h4>Instrucciones:</h4>
+                    <ul>
+                        <li>El archivo debe estar en formato .xlsx o .xls</li>
+                        <li>La primera fila debe contener los encabezados</li>
+                        <li>Asegúrate de incluir la columna "Código Interno"</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary close-modal">Cancelar</button>
+                <button id="processFile" class="btn btn-primary" disabled>Procesar Archivo</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for Product Maintaining -->
+    <div id="productModal" class="modal">
+        <div class="modal-content glass" style="max-width: 950px;">
+            <div class="modal-header">
+                <h3 id="modalTitle">Detalles de la Ficha Técnica</h3>
+                <button class="close-modal premium-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="productForm">
+                    <div class="form-scroll-container">
+                        <!-- Basic Info Section -->
+                        <!-- Basic Info Section -->
+                        <div class="form-row grid-3">
+                            <div class="form-group">
+                                <label>Código Producto</label>
+                                <input type="text" id="prod_code" name="Producto" required class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label>Tipo de Material</label>
+                                <select id="prod_material_type" name="material_type" class="form-input">
+                                    <option value="plastico">Polietileno / Plástico</option>
+                                    <option value="papel">Papel / Cartulina</option>
+                                    <option value="otro">Otro / General</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Nombre / Descripción</label>
+                                <input type="text" id="prod_name" name="Nombre" required class="form-input">
+                            </div>
+                        </div>
+
+                        <!-- Section 1: Especificaciones Técnicas -->
+                        <div class="form-section-title">1. Especificaciones Técnicas</div>
+                        <div class="form-row grid-2">
+                            <div class="form-group">
+                                <label>Material Fabricación</label>
+                                <input type="text" name="material_fabricacion" class="form-input"
+                                    placeholder="Ej: Polietileno de Alta Densidad">
+                            </div>
+                            <div class="form-group">
+                                <label>Función Producto</label>
+                                <input type="text" name="funcion_producto" class="form-input"
+                                    placeholder="Ej: Envase para productos químicos">
+                            </div>
+                        </div>
+                        <div class="form-row grid-4">
+                            <div class="form-group">
+                                <label>Espesor (Micras)</label>
+                                <input type="text" name="espesor" class="form-input" placeholder="Ej: 30 mic.">
+                            </div>
+                            <div class="form-group">
+                                <label>Ancho</label>
+                                <input type="text" name="ancho" class="form-input" placeholder="Ej: 30 + 10 cm">
+                            </div>
+                            <div class="form-group">
+                                <label>Largo</label>
+                                <input type="text" name="largo" class="form-input" placeholder="Ej: 40 cm">
+                            </div>
+                            <div class="form-group">
+                                <label>Color</label>
+                                <input type="text" name="color" class="form-input" placeholder="Ej: TRANSPARENTE">
+                            </div>
+                        </div>
+
+                        <!-- Section 2: HD Specs -->
+                        <div class="form-section-title" id="sec2_title">2. Especificaciones Productivas (HD)</div>
+                        <div class="form-row grid-3">
+                            <div class="form-group">
+                                <label id="label_hd_p">Alta Densidad (%)</label>
+                                <input type="text" name="hd_porcentaje" class="form-input" placeholder="Ej: 70%">
+                            </div>
+                            <div class="form-group">
+                                <label id="label_hd_f">Indice Fluidez</label>
+                                <input type="text" name="hd_fluidez" class="form-input" placeholder="190°C/5.0 KG.">
+                            </div>
+                            <div class="form-group">
+                                <label id="label_hd_d">Densidad (g/cm3)</label>
+                                <input type="text" name="hd_densidad" class="form-input" placeholder="ASTM D 792">
+                            </div>
+                        </div>
+
+                        <!-- Section 3: LLD Specs -->
+                        <div class="form-section-title" id="sec3_title">3. Especificaciones Productivas (LLD)</div>
+                        <div class="form-row grid-3">
+                            <div class="form-group">
+                                <label id="label_lld_p">Lineal Baja Densidad (%)</label>
+                                <input type="text" name="lld_porcentaje" class="form-input" placeholder="Ej: 30%">
+                            </div>
+                            <div class="form-group">
+                                <label id="label_lld_f">Indice Fluidez</label>
+                                <input type="text" name="lld_fluidez" class="form-input" placeholder="190°C/2.16 KG.">
+                            </div>
+                            <div class="form-group">
+                                <label id="label_lld_d">Densidad (g/cm3)</label>
+                                <input type="text" name="lld_densidad" class="form-input" placeholder="ASTM D 792">
+                            </div>
+                        </div>
+
+                        <!-- Section 4: Finished Product -->
+                        <div class="form-section-title">4. Producto Terminado</div>
+                        <div class="form-row grid-3">
+                            <div class="form-group">
+                                <label>Peso Rollo</label>
+                                <input type="text" name="peso_rollo" class="form-input" placeholder="Ej: 20 KG">
+                            </div>
+                            <div class="form-group">
+                                <label>Altura Rollo</label>
+                                <input type="text" name="altura_rollo" class="form-input" placeholder="Ej: 30 CM">
+                            </div>
+                            <div class="form-group">
+                                <label>Diámetro</label>
+                                <input type="text" name="diametro" class="form-input" placeholder="Ej: 25 CM">
+                            </div>
+                        </div>
+
+                        <div class="form-row grid-2">
+                            <div class="form-group">
+                                <label>Descripción Presentación / Embalaje</label>
+                                <textarea name="descripcion_embalaje" rows="5" class="form-input"
+                                    placeholder="Detalle el embalaje..."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label>Imagen de Referencia</label>
+                                <input type="file" id="prod_image" name="image" accept="image/*" class="form-input">
+                                <div id="imagePreview" class="image-preview">
+                                    <!-- Preview injected here -->
+                                </div>
+                                <input type="hidden" id="existing_image" name="existing_image">
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary close-modal">Cerrar</button>
+                <button type="submit" form="productForm" class="btn btn-primary"
+                    style="padding-left: 2rem; padding-right: 2rem;">
+                    🚀 Guardar Ficha Técnica
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Preview Modal -->
+    <div id="previewModal" class="modal">
+        <div class="modal-content glass" style="max-width: 1050px; width: 98%;">
+            <div class="modal-header">
+                <h3>Vista Previa de Ficha</h3>
+                <div style="display: flex; gap: 10px;">
+                    <button id="printPreview" class="btn btn-secondary btn-sm">🖨️ Imprimir</button>
+                    <button class="close-modal premium-close">&times;</button>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div id="previewContent">
+                    <!-- HTML Ficha will be injected here -->
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary close-modal">Cerrar Vista</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Template for PDF generation (hidden) -->
+    <div id="pdfTemplateContainer" style="display: none;">
+        <!-- PDF content will be injected here during generation -->
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

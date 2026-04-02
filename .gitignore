@@ -1,0 +1,9 @@
+# ignore some files
+# system files
+.DS_Store
+Thumbs.db
+
+# Project-specific: keep the "database" as requested
+# !data/
+# !img/productos/
+# !productos/productos.xlsx

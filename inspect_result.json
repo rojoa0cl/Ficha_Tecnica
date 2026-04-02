@@ -1,0 +1,34 @@
+{
+    "headers": {
+        "A": "'AC001-001'",
+        "B": "POTE ACRILICO  5 OZ CON TAPA ( 1000 UXC)",
+        "C": "1\/1\/2026",
+        "D": "1\/14\/2026"
+    },
+    "rows": [
+        {
+            "A": "'AC001-001'",
+            "B": "POTE ACRILICO  5 OZ CON TAPA ( 1000 UXC)",
+            "C": "1\/1\/2026",
+            "D": "1\/14\/2026"
+        },
+        {
+            "A": "'AC001-002'",
+            "B": "POTE ACRILICO  8 OZ CON TAPA ( 1000 UXC)",
+            "C": "1\/1\/2026",
+            "D": "1\/14\/2026"
+        },
+        {
+            "A": "'AC001-003'",
+            "B": "POTE ACRILICO 2 OZ CON TAPA ( 1000 UXC)",
+            "C": "1\/1\/2026",
+            "D": "1\/14\/2026"
+        },
+        {
+            "A": "'AC002-001'",
+            "B": "COPA CHAMPAGNE ACRILICA ( 400 UXC)",
+            "C": "1\/1\/2026",
+            "D": "1\/14\/2026"
+        }
+    ]
+}
